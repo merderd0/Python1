@@ -186,5 +186,5 @@ def calculate_occupancy(time):
     return print(f"Occupancy at {time}: {occupancy_rate:.2f}%")
 
 
-calculate_occupancy("19:00")
+calculate_occupancy("17:00")
 calculate_occupancy("13:00")
