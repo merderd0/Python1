@@ -187,4 +187,4 @@ def calculate_occupancy(time):
 
 
 calculate_occupancy("19:00")
-calculate_occupancy("14:00")
+calculate_occupancy("13:00")
